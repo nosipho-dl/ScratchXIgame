@@ -1,0 +1,6 @@
+{
+  "name": "The Night Forest",
+  "description": "An atmospheric action-adventure game about Jama and Khwezi exploring a mysterious forest, now featuring a post-boss cinematic ending sequence with branching paths.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
